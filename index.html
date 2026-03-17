@@ -88,6 +88,12 @@
             height: 80px;
         }
 
+        .logo-group {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
         .logo {
             display: flex;
             align-items: center;
@@ -98,6 +104,24 @@
         .logo img {
             height: 48px;
             width: auto;
+        }
+
+        .gst-badge {
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--gray-500);
+            background: var(--gray-50);
+            border: 1px solid var(--gray-200);
+            padding: 4px 10px;
+            border-radius: 6px;
+            white-space: nowrap;
+            letter-spacing: 0.3px;
+        }
+
+        @media (max-width: 1024px) {
+            .gst-badge {
+                display: none;
+            }
         }
 
         .nav-links {
@@ -1300,14 +1324,18 @@
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
-            <a href="#" class="logo">
-                <img src="logo.png" alt="Global Tech Services">
-            </a>
+            <div class="logo-group">
+                <a href="#" class="logo">
+                    <img src="logo.png" alt="Global Tech Services">
+                </a>
+                <span class="gst-badge">GST: 27AJJPJ5291Q1ZE</span>
+            </div>
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#services">Services</a></li>
                 <li><a href="#features">Features</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="blogs.html">Blog</a></li>
                 <li><a href="#contact" class="nav-cta">Contact Us</a></li>
             </ul>
             <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
@@ -1324,6 +1352,7 @@
         <a href="#services">Services</a>
         <a href="#features">Features</a>
         <a href="#about">About</a>
+        <a href="blogs.html">Blog</a>
         <a href="#contact">Contact Us</a>
     </div>
 
@@ -1689,6 +1718,7 @@
                         <li><a href="#services">Services</a></li>
                         <li><a href="#features">Features</a></li>
                         <li><a href="#about">About Us</a></li>
+                        <li><a href="blogs.html">Blog</a></li>
                     </ul>
                 </div>
                 <div>
