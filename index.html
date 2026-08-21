@@ -3,8 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Global Tech Services - Your trusted partner for web development, mobile applications, and custom software solutions.">
-    <title>Global Tech Services | Web & Mobile Development Experts</title>
+    <meta name="description" content="Global Tech Services builds web applications, iOS and Android apps, learning management systems, AI and computer vision solutions, and blockchain platforms. 20+ years, 100+ projects delivered.">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://www.global-techservices.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Global Tech Services | Web, Mobile, AI &amp; Blockchain Development">
+    <meta property="og:description" content="Global Tech Services builds web applications, iOS and Android apps, learning management systems, AI and computer vision solutions, and blockchain platforms.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.global-techservices.com/">
+    <meta property="og:site_name" content="Global Tech Services">
+    <meta property="og:image" content="https://www.global-techservices.com/logo.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Global Tech Services | Web, Mobile, AI &amp; Blockchain Development">
+    <meta name="twitter:description" content="Global Tech Services builds web applications, iOS and Android apps, learning management systems, AI and computer vision solutions, and blockchain platforms.">
+    <meta name="twitter:image" content="https://www.global-techservices.com/logo.png">
+
+    <title>Global Tech Services | Web, Mobile, AI &amp; Blockchain Development</title>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://www.global-techservices.com/#organization",
+                "name": "Global Tech Services",
+                "alternateName": ["GlobalTech Services", "Global Technology Services"],
+                "url": "https://www.global-techservices.com/",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://www.global-techservices.com/logo.png"
+                },
+                "email": "contact@global-techservices.com",
+                "description": "Global Tech Services is a software development company building web applications, mobile apps, learning management systems, AI and computer vision solutions, and blockchain and cryptocurrency exchange platforms.",
+                "foundingDate": "2005",
+                "areaServed": "Worldwide",
+                "knowsAbout": [
+                    "Web Development",
+                    "Mobile App Development",
+                    "Learning Management Systems",
+                    "Artificial Intelligence",
+                    "Computer Vision",
+                    "Vehicle Detection and ANPR",
+                    "Blockchain Development",
+                    "Cryptocurrency Exchange Development"
+                ],
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "contactType": "sales",
+                    "email": "contact@global-techservices.com",
+                    "availableLanguage": ["English"]
+                }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://www.global-techservices.com/#website",
+                "url": "https://www.global-techservices.com/",
+                "name": "Global Tech Services",
+                "publisher": { "@id": "https://www.global-techservices.com/#organization" },
+                "inLanguage": "en"
+            },
+            {
+                "@type": "ProfessionalService",
+                "@id": "https://www.global-techservices.com/#service",
+                "name": "Global Tech Services",
+                "parentOrganization": { "@id": "https://www.global-techservices.com/#organization" },
+                "url": "https://www.global-techservices.com/",
+                "areaServed": "Worldwide",
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Software Development Services",
+                    "itemListElement": [
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Development" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile App Development" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Learning Management System Development" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI and Computer Vision Solutions" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cryptocurrency Exchange Development" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Blockchain and Smart Contract Development" } }
+                    ]
+                }
+            }
+        ]
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -217,6 +301,92 @@
                 linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
             background-size: 60px 60px;
             pointer-events: none;
+        }
+
+
+        /* Rotating wireframe globe (pure CSS, no dependency) */
+        .hero-globe {
+            position: absolute;
+            left: 50%;
+            bottom: -20%;
+            transform: translateX(-50%);
+            width: clamp(300px, 42vw, 560px);
+            aspect-ratio: 1 / 1;
+            z-index: 1;
+            pointer-events: none;
+            -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 94%);
+            mask-image: linear-gradient(to bottom, #000 0%, #000 62%, transparent 94%);
+        }
+
+        .globe-sphere {
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            border: 1px solid rgba(147, 197, 253, 0.45);
+            background:
+                radial-gradient(circle at 34% 26%, rgba(96, 165, 250, 0.30) 0%, rgba(30, 64, 175, 0.20) 45%, rgba(15, 23, 42, 0.10) 72%),
+                radial-gradient(circle at 50% 50%, rgba(9, 14, 30, 0.72) 0%, rgba(9, 14, 30, 0.55) 78%, rgba(9, 14, 30, 0) 100%);
+            box-shadow:
+                inset 0 0 70px rgba(59, 130, 246, 0.22),
+                inset -20px -20px 80px rgba(2, 6, 23, 0.45),
+                0 0 100px rgba(59, 130, 246, 0.18);
+        }
+
+        /* latitudes: static ellipses, narrower toward the poles */
+        .globe-sphere .lat {
+            position: absolute;
+            left: 50%;
+            top: var(--t);
+            width: var(--w);
+            height: var(--h);
+            transform: translate(-50%, -50%);
+            border: 1px solid rgba(147, 197, 253, 0.28);
+            border-radius: 50%;
+        }
+
+        /* meridians: full-height ellipses squashed on X to fake rotation */
+        .globe-sphere .mer {
+            position: absolute;
+            inset: 0;
+            border: 1px solid rgba(147, 197, 253, 0.34);
+            border-radius: 50%;
+            animation: meridianSpin 16s linear infinite;
+            animation-delay: var(--d);
+            will-change: transform;
+        }
+
+        @keyframes meridianSpin {
+            0%, 100% { transform: scaleX(1); opacity: 0.75; }
+            50%      { transform: scaleX(0.02); opacity: 0.25; }
+        }
+
+        /* network nodes */
+        .globe-node {
+            position: absolute;
+            left: var(--x);
+            top: var(--y);
+            width: 8px;
+            height: 8px;
+            margin: -4px 0 0 -4px;
+            border-radius: 50%;
+            background: var(--primary-light);
+            box-shadow: 0 0 0 0 rgba(96, 165, 250, 0.55);
+            animation: nodePulse 3.2s ease-out infinite;
+            animation-delay: var(--d);
+        }
+
+        @keyframes nodePulse {
+            0%   { box-shadow: 0 0 0 0 rgba(96, 165, 250, 0.5); opacity: 1; }
+            70%  { box-shadow: 0 0 0 18px rgba(96, 165, 250, 0); opacity: 0.85; }
+            100% { box-shadow: 0 0 0 0 rgba(96, 165, 250, 0); opacity: 1; }
+        }
+
+        /* lift the copy so the globe has room beneath it */
+        .hero-content { margin-bottom: clamp(32px, 11vh, 130px); }
+
+        @media (prefers-reduced-motion: reduce) {
+            .globe-sphere .mer { animation: none; }
+            .globe-node { animation: none; }
         }
 
         .hero-content {
@@ -1304,6 +1474,9 @@
         }
 
         @media (max-width: 480px) {
+            .hero-globe { width: 100vw; bottom: -12%; opacity: 0.45; }
+            .hero-content { margin-bottom: 24px; }
+
             .hero-buttons {
                 flex-direction: column;
                 width: 100%;
@@ -1359,6 +1532,26 @@
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-grid"></div>
+        <div class="hero-globe" aria-hidden="true">
+            <div class="globe-sphere">
+                <span class="lat" style="--w:50%;   --h:7%;  --t:6.7%"></span>
+                <span class="lat" style="--w:86.6%; --h:12%; --t:25%"></span>
+                <span class="lat" style="--w:100%;  --h:15%; --t:50%"></span>
+                <span class="lat" style="--w:86.6%; --h:12%; --t:75%"></span>
+                <span class="lat" style="--w:50%;   --h:7%;  --t:93.3%"></span>
+                <span class="mer" style="--d:0s"></span>
+                <span class="mer" style="--d:-2.66s"></span>
+                <span class="mer" style="--d:-5.33s"></span>
+                <span class="mer" style="--d:-8s"></span>
+                <span class="mer" style="--d:-10.66s"></span>
+                <span class="mer" style="--d:-13.33s"></span>
+            </div>
+            <span class="globe-node" style="--x:38%; --y:31%; --d:0s"></span>
+            <span class="globe-node" style="--x:63%; --y:42%; --d:.8s"></span>
+            <span class="globe-node" style="--x:48%; --y:58%; --d:1.6s"></span>
+            <span class="globe-node" style="--x:29%; --y:52%; --d:2.4s"></span>
+            <span class="globe-node" style="--x:70%; --y:24%; --d:1.2s"></span>
+        </div>
         <div class="container">
             <div class="hero-content">
                 <div class="hero-badge">20+ Years of Excellence</div>

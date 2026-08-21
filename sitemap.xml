@@ -182,7 +182,43 @@
   </url>
   <url>
     <loc>https://www.global-techservices.com/blogs/cryptocurrency-exchange-development.html</loc>
-    <lastmod>2025-12-21</lastmod>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.global-techservices.com/blogs/crypto-exchange-development-cost.html</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.global-techservices.com/blogs/centralized-vs-decentralized-crypto-exchange.html</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.global-techservices.com/blogs/white-label-crypto-exchange-development.html</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.global-techservices.com/blogs/crypto-exchange-matching-engine-architecture.html</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.global-techservices.com/blogs/p2p-crypto-exchange-development.html</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.global-techservices.com/blogs/crypto-exchange-kyc-aml-compliance.html</loc>
+    <lastmod>2026-08-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

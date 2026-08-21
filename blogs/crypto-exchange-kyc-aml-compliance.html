@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="What KYC and AML compliance actually requires of a cryptocurrency exchange in 2026 — onboarding tiers, sanctions screening, transaction monitoring, Travel Rule, licensing by jurisdiction and the systems behind each.">
+    <meta name="keywords" content="crypto exchange KYC, crypto AML compliance, VASP licence, MiCA CASP, travel rule crypto, exchange compliance software">
+    <meta name="author" content="Global Tech Services">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://www.global-techservices.com/blogs/crypto-exchange-kyc-aml-compliance.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Crypto Exchange KYC and AML Compliance: An Operator&#x27;s Guide">
+    <meta property="og:description" content="What KYC and AML compliance actually requires of a cryptocurrency exchange in 2026 — onboarding tiers, sanctions screening, transaction monitoring, Travel Rule, licensing by jurisdiction and the systems behind each.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.global-techservices.com/blogs/crypto-exchange-kyc-aml-compliance.html">
+    <meta property="og:site_name" content="Global Tech Services">
+    <meta property="article:published_time" content="2026-02-19">
+    <meta property="article:modified_time" content="2026-08-21">
+    <meta property="article:section" content="Blockchain & Crypto">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Crypto Exchange KYC and AML Compliance: An Operator&#x27;s Guide">
+    <meta name="twitter:description" content="What KYC and AML compliance actually requires of a cryptocurrency exchange in 2026 — onboarding tiers, sanctions screening, transaction monitoring, Travel Rule, licensing by jurisdiction and the systems behind each.">
+
+    <title>Crypto Exchange KYC &amp; AML Compliance Guide 2026 | Global Tech Services</title>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "BlogPosting",
+                "@id": "https://www.global-techservices.com/blogs/crypto-exchange-kyc-aml-compliance.html#article",
+                "headline": "Crypto Exchange KYC and AML Compliance: An Operator's Guide",
+                "description": "What KYC and AML compliance actually requires of a cryptocurrency exchange in 2026 — onboarding tiers, sanctions screening, transaction monitoring, Travel Rule, licensing by jurisdiction and the systems behind each.",
+                "datePublished": "2026-02-19",
+                "dateModified": "2026-08-21",
+                "author": {
+                    "@type": "Organization",
+                    "name": "Global Tech Services",
+                    "url": "https://www.global-techservices.com",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://www.global-techservices.com/logo.png"
+                    }
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "name": "Global Tech Services",
+                    "url": "https://www.global-techservices.com",
+                    "logo": {
+                        "@type": "ImageObject",
+                        "url": "https://www.global-techservices.com/logo.png"
+                    }
+                },
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": "https://www.global-techservices.com/blogs/crypto-exchange-kyc-aml-compliance.html"
+                },
+                "articleSection": "Blockchain & Crypto",
+                "keywords": "crypto exchange KYC, crypto AML compliance, VASP licence, MiCA CASP, travel rule crypto, exchange compliance software",
+                "inLanguage": "en",
+                "wordCount": 1348,
+                "isPartOf": {
+                    "@type": "Blog",
+                    "@id": "https://www.global-techservices.com/blogs.html"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://www.global-techservices.com/blogs/crypto-exchange-kyc-aml-compliance.html#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "https://www.global-techservices.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Blog",
+                        "item": "https://www.global-techservices.com/blogs.html"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Crypto Exchange KYC and AML Compliance: An Operator's Guide",
+                        "item": "https://www.global-techservices.com/blogs/crypto-exchange-kyc-aml-compliance.html"
+                    }
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://www.global-techservices.com/blogs/crypto-exchange-kyc-aml-compliance.html#faq",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "What KYC level does a crypto exchange actually need?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Tiered. A basic tier with email, phone and government ID covers most retail users at modest limits. Enhanced due diligence — source of funds, proof of address, employment — applies above a volume threshold and to any PEP or high-risk-jurisdiction user. One-size-fits-all KYC either leaks risk or destroys conversion."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "What is the Travel Rule and does it apply to me?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "It requires the sending VASP to transmit originator and beneficiary information alongside transfers above a threshold — typically $/€1,000. It applies to essentially every licensed exchange. Implementation means joining an interoperability network such as TRP, IVMS-based protocols or a commercial provider, and handling counterparty VASP identification."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How much does exchange compliance tooling cost?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Realistically $50k–$200k per year for a mid-size exchange: blockchain analytics ($25k–$150k), sanctions and PEP screening ($12k–$50k), plus $0.80–$3.50 per KYC verification. Headcount is separate and usually larger."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Can I launch first and get licensed later?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "It is how many exchanges have operated, and it is increasingly how they get shut down. More practically: without a licence you will not keep a banking relationship, and without banking you have no fiat rails. Start the licence track before the build."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "What does a regulator actually inspect?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Evidence that your controls operate, not that they exist. Expect requests for: a sample of onboarding files, your screening hit-and-disposition log, transaction monitoring alert volumes with resolution reasoning, SAR filings, your risk assessment document, and proof of independent testing. Build the case management system that can produce these on demand."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+    <style>
+        :root {
+            --primary-blue: #1a56db;
+            --primary-dark: #0f172a;
+            --primary-light: #3b82f6;
+            --accent-purple: #7c3aed;
+            --white: #ffffff;
+            --gray-50: #f8fafc;
+            --gray-100: #f1f5f9;
+            --gray-200: #e2e8f0;
+            --gray-300: #cbd5e1;
+            --gray-400: #94a3b8;
+            --gray-500: #64748b;
+            --gray-600: #475569;
+            --gray-700: #334155;
+            --gray-800: #1e293b;
+            --gray-900: #0f172a;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--gray-700);
+            line-height: 1.8;
+            background: var(--white);
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Outfit', sans-serif;
+            color: var(--gray-900);
+            line-height: 1.3;
+        }
+
+        /* Navbar */
+        .navbar {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(255,255,255,0.95); backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--gray-100);
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+        .nav-container {
+            max-width: 1200px; margin: 0 auto; padding: 0 24px;
+            display: flex; align-items: center; justify-content: space-between; height: 80px;
+        }
+        .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .logo-group { display: flex; align-items: center; gap: 12px; }
+        .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+        .logo img { height: 48px; width: auto; }
+        .gst-badge { font-size: 11px; font-weight: 600; color: var(--gray-500); background: var(--gray-50); border: 1px solid var(--gray-200); padding: 4px 10px; border-radius: 6px; white-space: nowrap; letter-spacing: 0.3px; }
+        @media (max-width: 1024px) { .gst-badge { display: none; } }
+        .nav-links { display: flex; align-items: center; gap: 8px; list-style: none; }
+        .nav-links a {
+            text-decoration: none; color: var(--gray-600); font-weight: 500;
+            font-size: 15px; padding: 10px 18px; border-radius: 8px; transition: all 0.2s;
+        }
+        .nav-links a:hover { color: var(--primary-blue); background: var(--gray-50); }
+        .nav-links a.active { color: var(--primary-blue); font-weight: 600; }
+        .nav-cta {
+            background: var(--primary-blue) !important; color: var(--white) !important;
+            padding: 12px 24px !important; border-radius: 10px !important; font-weight: 600 !important;
+        }
+        .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1); background: #1e40af !important; }
+
+        .mobile-menu-btn { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+        .mobile-menu-btn span { display: block; width: 24px; height: 2px; background: var(--gray-700); margin: 6px 0; }
+
+        /* Blog Header */
+        .blog-header {
+            padding: 120px 0 60px;
+            background: linear-gradient(135deg, var(--gray-900) 0%, var(--gray-800) 100%);
+            color: white;
+        }
+        .blog-header .container { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+        .blog-category {
+            display: inline-block; background: rgba(59,130,246,0.2); color: var(--primary-light);
+            padding: 6px 16px; border-radius: 20px; font-size: 14px; font-weight: 600;
+            margin-bottom: 20px;
+        }
+        .blog-header h1 {
+            font-size: clamp(28px, 4vw, 42px); color: white; margin-bottom: 20px; font-weight: 800;
+        }
+        .blog-meta {
+            display: flex; align-items: center; gap: 20px; color: var(--gray-400); font-size: 14px;
+        }
+        .blog-meta span { display: flex; align-items: center; gap: 6px; }
+
+        /* Blog Content */
+        .blog-content {
+            max-width: 800px; margin: 0 auto; padding: 60px 24px;
+        }
+        .blog-content h2 {
+            font-size: 26px; margin-top: 48px; margin-bottom: 16px;
+            padding-bottom: 10px; border-bottom: 2px solid var(--gray-100);
+        }
+        .blog-content p {
+            font-size: 17px; margin-bottom: 24px; color: var(--gray-600);
+        }
+
+        /* CTA Section */
+        .blog-cta {
+            background: linear-gradient(135deg, var(--primary-blue), var(--accent-purple));
+            border-radius: 16px; padding: 48px; text-align: center;
+            margin: 48px 0; color: white;
+        }
+        .blog-cta h3 { color: white; font-size: 24px; margin-bottom: 12px; }
+        .blog-cta p { color: rgba(255,255,255,0.9); margin-bottom: 24px; }
+        .blog-cta a {
+            display: inline-block; background: white; color: var(--primary-blue);
+            padding: 14px 32px; border-radius: 10px; font-weight: 700;
+            text-decoration: none; transition: transform 0.2s;
+        }
+        .blog-cta a:hover { transform: translateY(-2px); }
+
+        /* Related Posts */
+        .related-section {
+            max-width: 800px; margin: 0 auto; padding: 0 24px 80px;
+        }
+        .related-section h2 {
+            font-size: 28px; margin-bottom: 32px; text-align: center;
+        }
+        .related-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px;
+        }
+        .related-card {
+            display: block; text-decoration: none; background: var(--gray-50);
+            border-radius: 12px; padding: 24px; transition: all 0.3s;
+            border: 1px solid var(--gray-100);
+        }
+        .related-card:hover {
+            transform: translateY(-4px); box-shadow: 0 12px 24px rgba(0,0,0,0.08);
+            border-color: var(--primary-light);
+        }
+        .related-card .related-category {
+            display: inline-block; font-size: 12px; font-weight: 600;
+            color: var(--primary-blue); text-transform: uppercase; margin-bottom: 8px;
+        }
+        .related-card h3 { font-size: 16px; margin-bottom: 8px; color: var(--gray-900); }
+        .related-card p { font-size: 14px; color: var(--gray-500); line-height: 1.5; }
+
+        /* Footer */
+        .footer {
+            background: var(--gray-900); color: var(--gray-400); padding: 60px 0 30px;
+        }
+        .footer .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        .footer-content {
+            display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px;
+            margin-bottom: 40px;
+        }
+        .footer-brand img { height: 40px; margin-bottom: 16px; }
+        .footer-brand p { font-size: 14px; line-height: 1.7; }
+        .footer h4 { color: white; margin-bottom: 16px; font-size: 16px; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 10px; }
+        .footer-links a { color: var(--gray-400); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+        .footer-links a:hover { color: white; }
+        .footer-bottom {
+            border-top: 1px solid var(--gray-800); padding-top: 24px;
+            display: flex; justify-content: space-between; align-items: center; font-size: 14px;
+        }
+        .social-links { display: flex; gap: 16px; }
+        .social-links a { color: var(--gray-400); transition: color 0.2s; }
+        .social-links a:hover { color: white; }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            max-width: 800px; margin: 0 auto; padding: 20px 24px 0;
+            font-size: 14px; color: var(--gray-400);
+        }
+        .breadcrumb a { color: var(--gray-500); text-decoration: none; }
+        .breadcrumb a:hover { color: var(--primary-blue); }
+
+
+        /* --- Long-form article enhancements --- */
+        .blog-content h3 { font-size: 20px; margin-top: 32px; margin-bottom: 12px; }
+        .blog-content ul, .blog-content ol { margin: 0 0 24px 22px; color: var(--gray-600); font-size: 17px; }
+        .blog-content li { margin-bottom: 10px; }
+        .blog-content strong { color: var(--gray-800); font-weight: 600; }
+        .blog-content a { color: var(--primary-blue); text-decoration: none; border-bottom: 1px solid rgba(26,86,219,0.25); }
+        .blog-content a:hover { border-bottom-color: var(--primary-blue); }
+        .lead { font-size: 19px !important; color: var(--gray-700) !important; }
+
+        .toc {
+            background: var(--gray-50); border: 1px solid var(--gray-200);
+            border-radius: 12px; padding: 24px 28px; margin-bottom: 40px;
+        }
+        .toc h2 {
+            font-size: 15px !important; text-transform: uppercase; letter-spacing: .08em;
+            color: var(--gray-500) !important; margin: 0 0 14px !important;
+            border: none !important; padding: 0 !important;
+        }
+        .toc ol { margin: 0 0 0 20px; font-size: 16px; }
+        .toc li { margin-bottom: 8px; }
+        .toc a { color: var(--gray-700); text-decoration: none; border: none; }
+        .toc a:hover { color: var(--primary-blue); }
+
+        .table-wrap { overflow-x: auto; margin: 0 0 28px; -webkit-overflow-scrolling: touch; }
+        .blog-content table { border-collapse: collapse; width: 100%; min-width: 480px; font-size: 15.5px; }
+        .blog-content th {
+            background: var(--gray-50); text-align: left; padding: 12px 14px;
+            font-family: 'Outfit', sans-serif; font-weight: 600; color: var(--gray-800);
+            border-bottom: 2px solid var(--gray-200); white-space: nowrap;
+        }
+        .blog-content td { padding: 12px 14px; border-bottom: 1px solid var(--gray-100); vertical-align: top; color: var(--gray-600); }
+        .blog-content tbody tr:hover { background: var(--gray-50); }
+
+        .callout {
+            border-left: 4px solid var(--primary-blue); background: rgba(26,86,219,0.04);
+            padding: 20px 24px; border-radius: 0 10px 10px 0; margin: 0 0 28px;
+        }
+        .callout p:last-child { margin-bottom: 0; }
+        .callout strong { color: var(--primary-blue); }
+
+        .faq { margin-top: 16px; }
+        .faq details {
+            border: 1px solid var(--gray-200); border-radius: 10px;
+            padding: 16px 20px; margin-bottom: 12px; background: var(--white);
+        }
+        .faq details[open] { background: var(--gray-50); }
+        .faq summary {
+            cursor: pointer; font-family: 'Outfit', sans-serif; font-weight: 600;
+            color: var(--gray-900); font-size: 17px; list-style: none;
+        }
+        .faq summary::-webkit-details-marker { display: none; }
+        .faq summary::after { content: '+'; float: right; color: var(--primary-blue); font-size: 22px; line-height: 1; }
+        .faq details[open] summary::after { content: '\2013'; }
+        .faq details p { margin: 14px 0 0; font-size: 16px; }
+
+        .cluster-nav {
+            background: var(--gray-50); border: 1px solid var(--gray-200);
+            border-radius: 12px; padding: 24px 28px; margin: 40px 0 0;
+        }
+        .cluster-nav h2 { font-size: 18px !important; margin: 0 0 14px !important; border: none !important; padding: 0 !important; }
+        .cluster-nav ul { list-style: none; margin: 0; }
+        .cluster-nav li { margin-bottom: 9px; padding-left: 20px; position: relative; }
+        .cluster-nav li::before { content: '\2192'; position: absolute; left: 0; color: var(--primary-blue); }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .mobile-menu-btn { display: block; }
+            .footer-content { grid-template-columns: 1fr; gap: 32px; }
+            .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+            .blog-meta { flex-wrap: wrap; }
+            .related-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo-group">
+                <a href="../index.html" class="logo">
+                    <img src="../logo.png" alt="Global Tech Services">
+                </a>
+                <span class="gst-badge">GST: 27AJJPJ5291Q1ZE</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#services">Services</a></li>
+                <li><a href="../index.html#features">Features</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../blogs.html" class="active">Blog</a></li>
+                <li><a href="../index.html#contact" class="nav-cta">Contact Us</a></li>
+            </ul>
+            <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('show')">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <div class="blog-header">
+        <div class="container">
+            <div class="breadcrumb" style="padding:0; margin-bottom:24px;">
+                <a href="../index.html" style="color:var(--gray-400)">Home</a> &nbsp;/&nbsp;
+                <a href="../blogs.html" style="color:var(--gray-400)">Blog</a> &nbsp;/&nbsp;
+                <span style="color:var(--gray-300)">Crypto Exchange KYC and AML Compliance: An Operator&#x27;s Guide</span>
+            </div>
+            <span class="blog-category">Blockchain & Crypto</span>
+            <h1>Crypto Exchange KYC and AML Compliance: An Operator&#x27;s Guide</h1>
+            <div class="blog-meta">
+                <span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    February 19, 2026 &middot; Updated August 21, 2026
+                </span>
+                <span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    7 min read
+                </span>
+                <span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    Global Tech Services
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog Content -->
+    <article class="blog-content">
+
+        <p class="lead">Compliance is the part of exchange development that founders defer and regulators inspect first. It is also, unusually, a system-design problem rather than a paperwork problem &mdash; almost every requirement below translates into a service you have to build, integrate and staff.</p>
+
+        <nav class="toc">
+            <h2>Contents</h2>
+            <ol>
+                <li><a href="#stack">The four-layer compliance stack</a></li>
+                <li><a href="#kyc">Onboarding and KYC tiers</a></li>
+                <li><a href="#screening">Sanctions and PEP screening</a></li>
+                <li><a href="#monitoring">Transaction monitoring</a></li>
+                <li><a href="#travelrule">The Travel Rule</a></li>
+                <li><a href="#licensing">Licensing by jurisdiction</a></li>
+                <li><a href="#systems">What you actually have to build</a></li>
+                <li><a href="#mistakes">Common compliance failures</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ol>
+        </nav>
+
+        <h2 id="stack">1. The Four-Layer Stack</h2>
+
+        <div class="table-wrap">
+        <table>
+            <thead><tr><th>Layer</th><th>Question it answers</th><th>Runs</th></tr></thead>
+            <tbody>
+                <tr><td>Onboarding (KYC/KYB)</td><td>Who is this?</td><td>At signup, and on tier upgrade</td></tr>
+                <tr><td>Screening</td><td>Are they prohibited?</td><td>At signup and continuously on list updates</td></tr>
+                <tr><td>Monitoring</td><td>Is this behaviour consistent with who they said they are?</td><td>Every transaction, always</td></tr>
+                <tr><td>Reporting</td><td>What must we tell the regulator?</td><td>On trigger, plus periodic returns</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <div class="callout">
+            <p><strong>The layer teams underbuild is monitoring.</strong> Onboarding is a vendor integration and feels like progress. Monitoring is an always-on system producing alerts that humans must triage &mdash; and it is the layer a regulator examines when deciding whether your programme is real.</p>
+        </div>
+
+        <h2 id="kyc">2. Onboarding and KYC Tiers</h2>
+
+        <p>Tiering is how you keep conversion without leaking risk.</p>
+
+        <div class="table-wrap">
+        <table>
+            <thead><tr><th>Tier</th><th>Requirements</th><th>Typical limits</th><th>Verification time</th></tr></thead>
+            <tbody>
+                <tr><td>0 &mdash; Browse</td><td>Email</td><td>No trading, no deposits</td><td>Instant</td></tr>
+                <tr><td>1 &mdash; Basic</td><td>Government ID + liveness selfie</td><td>~$1k&ndash;$5k/day</td><td>Seconds to minutes</td></tr>
+                <tr><td>2 &mdash; Verified</td><td>+ Proof of address</td><td>~$50k/day</td><td>Minutes to hours</td></tr>
+                <tr><td>3 &mdash; Enhanced (EDD)</td><td>+ Source of funds/wealth, occupation</td><td>Negotiated</td><td>Days &mdash; manual review</td></tr>
+                <tr><td>Corporate (KYB)</td><td>Incorporation docs, UBO chain, directors</td><td>Negotiated</td><td>Days to weeks</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>What good onboarding does</h3>
+        <ul>
+            <li><strong>Liveness detection</strong>, not just a document photo. Static document checks are defeated trivially.</li>
+            <li><strong>Document authenticity checks</strong> &mdash; MRZ parsing, chip reading where available, template matching.</li>
+            <li><strong>Duplicate identity detection</strong> across accounts using biometric hashing.</li>
+            <li><strong>Risk scoring at onboarding</strong> &mdash; jurisdiction, PEP status, expected activity &mdash; which then feeds the monitoring thresholds.</li>
+            <li><strong>Full artefact retention</strong> for 5&ndash;7 years, in a system you control, encrypted at rest with access logging.</li>
+        </ul>
+
+        <h2 id="screening">3. Sanctions and PEP Screening</h2>
+
+        <p>Screening is not an onboarding event. It is a standing obligation.</p>
+
+        <ul>
+            <li><strong>Lists:</strong> OFAC SDN and consolidated, UN, EU, UK OFSI, plus any local list in your jurisdictions.</li>
+            <li><strong>Also screen:</strong> PEPs and their close associates, adverse media, and &mdash; crucially &mdash; crypto addresses appearing on sanctions lists.</li>
+            <li><strong>Re-screen the entire user base on every list update.</strong> A user clean at signup can be designated tomorrow. If you only screen at onboarding, you will find out from a regulator.</li>
+            <li><strong>Fuzzy matching with tuned thresholds.</strong> Too loose and your team drowns in false positives; too tight and you miss transliteration variants. Expect to tune this continuously.</li>
+            <li><strong>Log every hit and its disposition</strong> with the reviewer's identity and reasoning. This log is inspected.</li>
+        </ul>
+
+        <h2 id="monitoring">4. Transaction Monitoring</h2>
+
+        <h3>On-chain</h3>
+        <p>Every deposit address and every withdrawal destination is scored against blockchain analytics for exposure to mixers, sanctioned entities, darknet markets, ransomware and known theft addresses. Set policy by risk band: auto-accept, hold for review, or reject and file.</p>
+
+        <h3>Off-chain / behavioural</h3>
+        <div class="table-wrap">
+        <table>
+            <thead><tr><th>Pattern</th><th>Why it matters</th></tr></thead>
+            <tbody>
+                <tr><td>Structuring</td><td>Deposits deliberately kept below reporting thresholds</td></tr>
+                <tr><td>Rapid in-out</td><td>Deposit, minimal trading, immediate withdrawal &mdash; classic layering</td></tr>
+                <tr><td>Activity vs declared profile</td><td>A stated $2k/month user moving $200k</td></tr>
+                <tr><td>Linked account clusters</td><td>Shared devices, IPs or payment instruments across "unrelated" accounts</td></tr>
+                <tr><td>Dormant reactivation</td><td>Long-idle account suddenly transacting at volume</td></tr>
+                <tr><td>Round-number wash patterns</td><td>Self-trading to fabricate volume or launder</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <div class="callout">
+            <p><strong>Alerts need a workflow, not an inbox.</strong> Every alert must have an owner, a state, a deadline and a documented resolution. An alert queue nobody works is worse than no monitoring &mdash; it demonstrates that you detected something and did nothing.</p>
+        </div>
+
+        <h2 id="travelrule">5. The Travel Rule</h2>
+
+        <p>FATF Recommendation 16, applied to crypto. For transfers above the local threshold (commonly $1,000 or &euro;1,000) the sending VASP must transmit originator and beneficiary information to the receiving VASP.</p>
+
+        <p>What this means in engineering terms:</p>
+        <ol>
+            <li><strong>Counterparty identification</strong> &mdash; determine whether a withdrawal address belongs to a VASP, a self-hosted wallet, or an unknown party.</li>
+            <li><strong>Data exchange</strong> &mdash; transmit IVMS 101 formatted data over an interoperability protocol or commercial network.</li>
+            <li><strong>Self-hosted wallet handling</strong> &mdash; several jurisdictions require proof the user controls the destination address (a signed message or satoshi test).</li>
+            <li><strong>Inbound handling</strong> &mdash; receive, validate and store counterparty data, and reconcile it against the arriving transaction.</li>
+            <li><strong>Sunrise-period policy</strong> &mdash; decide what you do when the counterparty VASP is in a jurisdiction that has not implemented the rule.</li>
+        </ol>
+
+        <h2 id="licensing">6. Licensing by Jurisdiction</h2>
+
+        <div class="table-wrap">
+        <table>
+            <thead><tr><th>Jurisdiction</th><th>Regime</th><th>Timeline</th><th>Practical note</th></tr></thead>
+            <tbody>
+                <tr><td>European Union</td><td>MiCA CASP authorisation</td><td>6&ndash;12 months</td><td>Passports across all 27 member states &mdash; the best value licence available</td></tr>
+                <tr><td>United Kingdom</td><td>FCA cryptoasset registration</td><td>9&ndash;18 months</td><td>Historically low approval rate; over-prepare the AML programme</td></tr>
+                <tr><td>United States</td><td>FinCEN MSB + state MTLs</td><td>12&ndash;24 months</td><td>State-by-state; surety bonds dominate the cost</td></tr>
+                <tr><td>UAE (Dubai)</td><td>VARA</td><td>6&ndash;12 months</td><td>Clear categories, strong banking access</td></tr>
+                <tr><td>Singapore</td><td>MAS DPT under the PSA</td><td>9&ndash;18 months</td><td>High governance bar, selective approval</td></tr>
+                <tr><td>Hong Kong</td><td>SFC VATP licence</td><td>9&ndash;18 months</td><td>Strict custody and insurance requirements</td></tr>
+                <tr><td>Switzerland</td><td>FINMA / SRO membership</td><td>6&ndash;12 months</td><td>Mature regime, high credibility</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h2 id="systems">7. What You Actually Have to Build</h2>
+
+        <p>Vendors provide the data. You build the systems around it.</p>
+        <ul>
+            <li><strong>Case management</strong> &mdash; queues, assignment, SLAs, evidence attachment, decision logging, audit trail. This is the single most important internal tool you will build for compliance.</li>
+            <li><strong>Risk engine</strong> &mdash; combines onboarding risk, jurisdiction, behaviour and on-chain exposure into a live per-user score that drives limits and thresholds.</li>
+            <li><strong>Policy configuration</strong> &mdash; rules and thresholds must be changeable by the compliance team without a code deploy. If a threshold change requires engineering, it will not happen when it needs to.</li>
+            <li><strong>Regulatory reporting export</strong> &mdash; produce SAR/STR packages and periodic returns in the required format on demand.</li>
+            <li><strong>Immutable audit log</strong> &mdash; every admin action, outside the reach of admin users.</li>
+            <li><strong>Data retention and deletion</strong> &mdash; retention obligations and privacy law obligations conflict. Model this explicitly rather than discovering it during an audit.</li>
+        </ul>
+
+        <h2 id="mistakes">8. Common Compliance Failures</h2>
+        <ol>
+            <li><strong>Screening once at signup.</strong> Lists change daily; your obligation is continuous.</li>
+            <li><strong>Alerts with no workflow.</strong> Detection without disposition is worse than no detection.</li>
+            <li><strong>Thresholds hardcoded in application code.</strong> Compliance cannot tune what only engineering can change.</li>
+            <li><strong>KYC data held only in the vendor's system.</strong> When you switch vendors or the regulator asks, the record must be yours.</li>
+            <li><strong>No documented risk assessment.</strong> It is the first document requested in an inspection and the one nobody has written.</li>
+            <li><strong>Treating compliance as launch-blocking rather than continuous.</strong> Programmes decay; independent testing is what catches the decay.</li>
+        </ol>
+
+        <p>For how this layer sits alongside custody and the trading core, see the <a href="cryptocurrency-exchange-development.html">complete cryptocurrency exchange development guide</a> and the <a href="crypto-exchange-development-cost.html">cost breakdown</a>.</p>
+
+        <h2 id="faq">Frequently Asked Questions</h2>
+        <div class="faq">            <details>
+                <summary>What KYC level does a crypto exchange actually need?</summary>
+                <p>Tiered. A basic tier with email, phone and government ID covers most retail users at modest limits. Enhanced due diligence — source of funds, proof of address, employment — applies above a volume threshold and to any PEP or high-risk-jurisdiction user. One-size-fits-all KYC either leaks risk or destroys conversion.</p>
+            </details>
+            <details>
+                <summary>What is the Travel Rule and does it apply to me?</summary>
+                <p>It requires the sending VASP to transmit originator and beneficiary information alongside transfers above a threshold — typically $/€1,000. It applies to essentially every licensed exchange. Implementation means joining an interoperability network such as TRP, IVMS-based protocols or a commercial provider, and handling counterparty VASP identification.</p>
+            </details>
+            <details>
+                <summary>How much does exchange compliance tooling cost?</summary>
+                <p>Realistically $50k–$200k per year for a mid-size exchange: blockchain analytics ($25k–$150k), sanctions and PEP screening ($12k–$50k), plus $0.80–$3.50 per KYC verification. Headcount is separate and usually larger.</p>
+            </details>
+            <details>
+                <summary>Can I launch first and get licensed later?</summary>
+                <p>It is how many exchanges have operated, and it is increasingly how they get shut down. More practically: without a licence you will not keep a banking relationship, and without banking you have no fiat rails. Start the licence track before the build.</p>
+            </details>
+            <details>
+                <summary>What does a regulator actually inspect?</summary>
+                <p>Evidence that your controls operate, not that they exist. Expect requests for: a sample of onboarding files, your screening hit-and-disposition log, transaction monitoring alert volumes with resolution reasoning, SAR filings, your risk assessment document, and proof of independent testing. Build the case management system that can produce these on demand.</p>
+            </details></div>
+
+        <div class="blog-cta">
+            <h3>Building the Compliance Layer?</h3>
+            <p>We integrate KYC, screening, monitoring and Travel Rule into exchange platforms — and build the case management your regulator will ask to see.</p>
+            <a href="../index.html#contact">Talk to Our Blockchain Team</a>
+        </div>
+        <nav class="cluster-nav">
+            <h2>More on Crypto Exchange Development</h2>
+            <ul>
+                <li><a href="cryptocurrency-exchange-development.html">Cryptocurrency Exchange Development: The Complete 2026 Guide</a></li>
+                <li><a href="crypto-exchange-development-cost.html">How Much Does It Cost to Build a Crypto Exchange in 2026?</a></li>
+                <li><a href="centralized-vs-decentralized-crypto-exchange.html">Centralized vs Decentralized Crypto Exchange Development</a></li>
+                <li><a href="white-label-crypto-exchange-development.html">White Label Crypto Exchange: Build vs Buy in 2026</a></li>
+                <li><a href="crypto-exchange-matching-engine-architecture.html">Crypto Exchange Matching Engine Architecture Explained</a></li>
+                <li><a href="p2p-crypto-exchange-development.html">P2P Crypto Exchange Development: Escrow, Disputes and Payments</a></li>
+            </ul>
+        </nav>
+    </article>
+
+    <!-- Related Posts -->
+    <section class="related-section">
+        <h2>Related Articles</h2>
+        <div class="related-grid">
+                <a href="cryptocurrency-exchange-development.html" class="related-card">
+                    <span class="related-category">Blockchain &amp; Crypto</span>
+                    <h3>Cryptocurrency Exchange Development: The Complete 2026 Guide</h3>
+                    <p>Architecture, matching engine, custody, compliance, cost and timeline — the full engineering guide.</p>
+                </a>
+                <a href="crypto-exchange-development-cost.html" class="related-card">
+                    <span class="related-category">Blockchain &amp; Crypto</span>
+                    <h3>How Much Does It Cost to Build a Crypto Exchange in 2026?</h3>
+                    <p>Line-by-line budget for white label, custom CEX, DEX and P2P builds, including licensing and liquidity.</p>
+                </a>
+                <a href="centralized-vs-decentralized-crypto-exchange.html" class="related-card">
+                    <span class="related-category">Blockchain &amp; Crypto</span>
+                    <h3>Centralized vs Decentralized Crypto Exchange Development</h3>
+                    <p>CEX vs DEX compared on custody, latency, regulation, cost and revenue — with a decision framework.</p>
+                </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="../logo.png" alt="Global Tech Services">
+                    <p>Transforming businesses through innovative technology solutions. Your trusted partner for web development, mobile apps, and digital transformation.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../index.html#services">Services</a></li>
+                        <li><a href="../blogs.html">Blog</a></li>
+                        <li><a href="../index.html#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#services">Web Development</a></li>
+                        <li><a href="../index.html#services">Mobile Apps</a></li>
+                        <li><a href="../index.html#services">AI Applications</a></li>
+                        <li><a href="../index.html#services">Blockchain & Crypto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:contact@global-techservices.com">contact@global-techservices.com</a></li>
+                        <li><a href="../index.html#contact">Send a Message</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Global Tech Services. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                    <a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                    <a href="#" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
